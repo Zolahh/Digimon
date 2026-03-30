@@ -1,0 +1,842 @@
+[
+    {
+        "id": 1,
+        "anime": "Digimon Adventure - Opening 1",
+        "name": "Butter-Fly by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/50hqw3.webm",
+        "mp3": "https://naedist.animemusicquiz.com/u3ufrj.mp3"
+    },
+    {
+        "id": 2,
+        "anime": "Digimon Adventure - Ending 1",
+        "name": "I wish by AiM",
+        "video": "https://naedist.animemusicquiz.com/xarnf8.webm",
+        "mp3": "https://naedist.animemusicquiz.com/zpz8d2.mp3"
+    },
+    {
+        "id": 3,
+        "anime": "Digimon Adventure - Ending 2",
+        "name": "keep on by AiM",
+        "video": "https://naedist.animemusicquiz.com/j5uhf6.webm",
+        "mp3": "https://naedist.animemusicquiz.com/3zcaef.mp3"
+    },
+    {
+        "id": 4,
+        "anime": "Digimon Adventure - Insert Song",
+        "name": "brave heart by Ayumi Miyazaki",
+        "video": "https://naedist.animemusicquiz.com/jtxz8g.webm",
+        "mp3": "https://naedist.animemusicquiz.com/rmh7kq.mp3"
+    },
+    {
+        "id": 5,
+        "anime": "Digimon Adventure - Insert Song",
+        "name": "Seven (Acoustic Version) by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/0ka20b.webm",
+        "mp3": "https://naedist.animemusicquiz.com/nrswod.mp3"
+    },
+    {
+        "id": 6,
+        "anime": "Digimon Adventure - Insert Song",
+        "name": "Seven by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/l9idwi.webm",
+        "mp3": "https://naedist.animemusicquiz.com/lowtc3.mp3"
+    },
+    {
+        "id": 7,
+        "anime": "Digimon Adventure - Insert Song",
+        "name": "Yuuki o Tsubasa ni Shite by Toshiko Fujita",
+        "video": "https://naedist.animemusicquiz.com/zv0v7z.webm",
+        "mp3": "https://naedist.animemusicquiz.com/yly0x5.mp3"
+    },
+    {
+        "id": 8,
+        "anime": "Digimon Adventure - Insert Song",
+        "name": "Butter-Fly~Piano Version~ by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/j1pmst.webm",
+        "mp3": "https://naedist.animemusicquiz.com/8uw15i.mp3"
+    },
+    {
+        "id": 9,
+        "anime": "Digimon Adventure 02: Diablomon no Gyakushuu - Ending 1",
+        "name": "Friend ~Itsumademo Wasurenai~ by AiM",
+        "video": "https://naedist.animemusicquiz.com/4w1cmf.webm",
+        "mp3": "https://naedist.animemusicquiz.com/9s080o.mp3"
+    },
+    {
+        "id": 10,
+        "anime": "Digimon Adventure 02 - Opening 1",
+        "name": "Target ~Akai Shougeki~ by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/p7lwmp.webm",
+        "mp3": "https://naedist.animemusicquiz.com/ijaxfo.mp3"
+    },
+    {
+        "id": 11,
+        "anime": "Digimon Adventure 02 - Ending 1",
+        "name": "Ashita wa Atashi no Kaze ga Fuku by AiM",
+        "video": "https://naedist.animemusicquiz.com/afd0gj.webm",
+        "mp3": "https://naedist.animemusicquiz.com/fyledw.mp3"
+    },
+    {
+        "id": 12,
+        "anime": "Digimon Adventure 02 - Ending 2",
+        "name": "Itsumo Itsudemo by AiM",
+        "video": "https://naedist.animemusicquiz.com/g57nqf.webm",
+        "mp3": "https://naedist.animemusicquiz.com/mj3v5e.mp3"
+    },
+    {
+        "id": 13,
+        "anime": "Digimon Adventure 02 - Insert Song",
+        "name": "Beat Hit! by Ayumi Miyazaki",
+        "video": "https://naedist.animemusicquiz.com/gkstip.webm",
+        "mp3": "https://naedist.animemusicquiz.com/v3va8w.mp3"
+    },
+    {
+        "id": 14,
+        "anime": "Digimon Adventure 02 - Insert Song",
+        "name": "Break Up! by Ayumi Miyazaki",
+        "video": "https://naedist.animemusicquiz.com/e1u9yo.webm",
+        "mp3": "https://naedist.animemusicquiz.com/zjwcwh.mp3"
+    },
+    {
+        "id": 15,
+        "anime": "Digimon Adventure 02 - Insert Song",
+        "name": "Boku wa Boku Datte by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/xahi3a.webm",
+        "mp3": "https://naedist.animemusicquiz.com/dvtizm.mp3"
+    },
+    {
+        "id": 16,
+        "anime": "Digimon Adventure 02 - Insert Song",
+        "name": "Now is the time!! by AiM",
+        "video": "https://naedist.animemusicquiz.com/g5nkkr.webm",
+        "mp3": "https://naedist.animemusicquiz.com/2r7zik.mp3"
+    },
+    {
+        "id": 17,
+        "anime": "Digimon Adventure 02 - Insert Song",
+        "name": "sun goes down by AiM",
+        "video": "https://naedist.animemusicquiz.com/bgg711.webm",
+        "mp3": "https://naedist.animemusicquiz.com/dtzh1j.mp3"
+    },
+    {
+        "id": 18,
+        "anime": "Digimon Adventure 02 - Insert Song",
+        "name": "Bokura no Digital World by Digimon All Stars, Kouji Wada, AiM",
+        "video": "https://naedist.animemusicquiz.com/6ukksv.webm",
+        "mp3": "https://naedist.animemusicquiz.com/ozdjl0.mp3"
+    },
+    {
+        "id": 19,
+        "anime": "Digimon Adventure 02 - Insert Song",
+        "name": "Tenshi no Inori by AiM",
+        "video": "https://naedist.animemusicquiz.com/f8yr2e.webm",
+        "mp3": "https://naedist.animemusicquiz.com/p9lkhz.mp3"
+    },
+    {
+        "id": 20,
+        "anime": "Digimon Adventure 02 - Insert Song",
+        "name": "Negai Kanaeru Kagi by Youto Kazama",
+        "video": "https://naedist.animemusicquiz.com/vol8br.webm",
+        "mp3": "https://naedist.animemusicquiz.com/ywwosj.mp3"
+    },
+    {
+        "id": 21,
+        "anime": "Digimon Adventure 02 - Insert Song",
+        "name": "Minna no Christmas by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/cth4yn.webm",
+        "mp3": "https://naedist.animemusicquiz.com/t4x8gn.mp3"
+    },
+    {
+        "id": 22,
+        "anime": "Digimon Adventure 02 - Insert Song",
+        "name": "Walk on the Edge ~Ishida Yamato no Theme~ by Youto Kazama",
+        "video": "https://naedist.animemusicquiz.com/tpr2gy.webm",
+        "mp3": "https://naedist.animemusicquiz.com/5hcp36.mp3"
+    },
+    {
+        "id": 23,
+        "anime": "Digimon Tamers - Opening 1",
+        "name": "The Biggest Dreamer by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/11r92o.webm",
+        "mp3": "https://naedist.animemusicquiz.com/w7zr4v.mp3"
+    },
+    {
+        "id": 24,
+        "anime": "Digimon Tamers - Ending 1",
+        "name": "My Tomorrow by AiM",
+        "video": "https://naedist.animemusicquiz.com/y1g20b.webm",
+        "mp3": "https://naedist.animemusicquiz.com/5sidys.mp3"
+    },
+    {
+        "id": 25,
+        "anime": "Digimon Tamers - Ending 2",
+        "name": "Days -Aijou to Nichijou- by AiM",
+        "video": "https://naedist.animemusicquiz.com/pmznxt.webm",
+        "mp3": "https://naedist.animemusicquiz.com/3j2tpn.mp3"
+    },
+    {
+        "id": 26,
+        "anime": "Digimon Tamers - Insert Song",
+        "name": "3 Primary Colors by Tamers",
+        "video": "https://naedist.animemusicquiz.com/dokxaj.webm",
+        "mp3": "https://naedist.animemusicquiz.com/djqo5e.mp3"
+    },
+    {
+        "id": 27,
+        "anime": "Digimon Tamers - Insert Song",
+        "name": "EVO by WILD CHILD BOUND",
+        "video": "https://naedist.animemusicquiz.com/sj50y7.webm",
+        "mp3": "https://naedist.animemusicquiz.com/auy4lw.mp3"
+    },
+    {
+        "id": 28,
+        "anime": "Digimon Tamers - Insert Song",
+        "name": "One Vision by Takayoshi Tanimoto",
+        "video": "https://naedist.animemusicquiz.com/uvd8qk.webm",
+        "mp3": "https://naedist.animemusicquiz.com/lzv6iu.mp3"
+    },
+    {
+        "id": 29,
+        "anime": "Digimon Tamers - Insert Song",
+        "name": "SLASH!! by Michihiko Ohta",
+        "video": "https://naedist.animemusicquiz.com/l0s4oq.webm",
+        "mp3": "https://naedist.animemusicquiz.com/l61zra.mp3"
+    },
+    {
+        "id": 30,
+        "anime": "Digimon Tamers - Insert Song",
+        "name": "KAZE by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/kpk7tl.webm",
+        "mp3": "https://naedist.animemusicquiz.com/sr8qk8.mp3"
+    },
+    {
+        "id": 31,
+        "anime": "Digimon Tamers - Insert Song",
+        "name": "Starting Point by Kouji Wada, AiM, Michihiko Ohta",
+        "video": "https://naedist.animemusicquiz.com/rvnzc2.webm",
+        "mp3": "https://naedist.animemusicquiz.com/vn98lu.mp3"
+    },
+    {
+        "id": 32,
+        "anime": "Digimon Tamers - Insert Song",
+        "name": "Otoko Shibuki by Yukiko Tamaki, Touko Aoyama",
+        "video": "https://naedist.animemusicquiz.com/lxjniy.webm",
+        "mp3": "https://naedist.animemusicquiz.com/7s0qye.mp3"
+    },
+    {
+        "id": 33,
+        "anime": "Digimon Tamers - Insert Song",
+        "name": "Black intruder by Hiroki Takahashi",
+        "video": "https://naedist.animemusicquiz.com/uzjhwq.webm",
+        "mp3": "https://naedist.animemusicquiz.com/fnz6zi.mp3"
+    },
+    {
+        "id": 34,
+        "anime": "Digimon Tamers - Insert Song",
+        "name": "Culu Culu Culumon by Tomoko Kaneda",
+        "video": "https://naedist.animemusicquiz.com/evuc9v.webm",
+        "mp3": "https://naedist.animemusicquiz.com/8qaw1z.mp3"
+    },
+    {
+        "id": 35,
+        "anime": "Digimon Tamers - Insert Song",
+        "name": "Fragile heart by AiM",
+        "video": "https://naedist.animemusicquiz.com/d7tgxo.webm",
+        "mp3": "https://naedist.animemusicquiz.com/wlfibx.mp3"
+    },
+    {
+        "id": 36,
+        "anime": "Digimon Tamers - Insert Song",
+        "name": "Across the tears by Makoto Tsumura",
+        "video": "https://naedist.animemusicquiz.com/60os8h.webm",
+        "mp3": "https://naedist.animemusicquiz.com/asd9bm.mp3"
+    },
+    {
+        "id": 37,
+        "anime": "Digimon Tamers - Insert Song",
+        "name": "Himawari by AiM",
+        "video": "https://naedist.animemusicquiz.com/d34btz.webm",
+        "mp3": "https://naedist.animemusicquiz.com/un852n.mp3"
+    },
+    {
+        "id": 38,
+        "anime": "Digimon Tamers - Insert Song",
+        "name": "Maisange ~Sakuyamon no Uta~ by Yuka Imai",
+        "video": "https://naedist.animemusicquiz.com/m1udab.webm",
+        "mp3": "https://naedist.animemusicquiz.com/8k3hl4.mp3"
+    },
+    {
+        "id": 39,
+        "anime": "Digimon Frontier - Opening 1",
+        "name": "FIRE!! by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/t0liiz.webm",
+        "mp3": "https://naedist.animemusicquiz.com/rrzjfv.mp3"
+    },
+    {
+        "id": 40,
+        "anime": "Digimon Frontier - Ending 1",
+        "name": "Innocent ~Mujaki na Mama de~ by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/d4sgi4.webm",
+        "mp3": "https://naedist.animemusicquiz.com/6mz3hf.mp3"
+    },
+    {
+        "id": 41,
+        "anime": "Digimon Frontier - Ending 2",
+        "name": "an Endless tale by Kouji Wada &AiM",
+        "video": "https://naedist.animemusicquiz.com/uutx1e.webm",
+        "mp3": "https://naedist.animemusicquiz.com/sb7xjy.mp3"
+    },
+    {
+        "id": 42,
+        "anime": "Digimon Frontier - Insert Song",
+        "name": "Blader by Kenichi Suzumura",
+        "video": "https://naedist.animemusicquiz.com/bwm8fg.webm",
+        "mp3": "https://naedist.animemusicquiz.com/okk9zd.mp3"
+    },
+    {
+        "id": 43,
+        "anime": "Digimon Frontier - Insert Song",
+        "name": "Oreta Tsubasa de ~With Broken Wings~ by Kenichi Suzumura",
+        "video": "https://naedist.animemusicquiz.com/xyvwb6.webm",
+        "mp3": "https://naedist.animemusicquiz.com/s556nv.mp3"
+    },
+    {
+        "id": 44,
+        "anime": "Digimon Frontier - Insert Song",
+        "name": "Salamander by Junko Takeuchi",
+        "video": "https://naedist.animemusicquiz.com/shlxsb.webm",
+        "mp3": "https://naedist.animemusicquiz.com/62ef1g.mp3"
+    },
+    {
+        "id": 45,
+        "anime": "Digimon Frontier - Insert Song",
+        "name": "Say Yes! by Kumiko Watanabe",
+        "video": "https://naedist.animemusicquiz.com/4ybdq6.webm",
+        "mp3": "https://naedist.animemusicquiz.com/pxb2c3.mp3"
+    },
+    {
+        "id": 46,
+        "anime": "Digimon Frontier - Insert Song",
+        "name": "The last element by Ayumi Miyazaki",
+        "video": "https://naedist.animemusicquiz.com/o3h80k.webm",
+        "mp3": "https://naedist.animemusicquiz.com/ocof1n.mp3"
+    },
+    {
+        "id": 47,
+        "anime": "Digimon Frontier - Insert Song",
+        "name": "Haruka na Okurimono by Kouji Wada &AiM",
+        "video": "https://naedist.animemusicquiz.com/4pewbt.webm",
+        "mp3": "https://naedist.animemusicquiz.com/wr4s5s.mp3"
+    },
+    {
+        "id": 48,
+        "anime": "Digimon Frontier - Insert Song",
+        "name": "With The Will by Spirit Singers",
+        "video": "https://naedist.animemusicquiz.com/ju4hr4.webm",
+        "mp3": "https://naedist.animemusicquiz.com/bcpkpl.mp3"
+    },
+    {
+        "id": 49,
+        "anime": "Digimon Tamers: Boukensha-tachi no Tatakai - Ending 1",
+        "name": "Moving on! by AiM",
+        "video": "https://naedist.animemusicquiz.com/rdiyw7.webm",
+        "mp3": "https://naedist.animemusicquiz.com/iw7vui.mp3"
+    },
+    {
+        "id": 50,
+        "anime": "Digimon Tamers: Boukensha-tachi no Tatakai - Insert Song",
+        "name": "Tomodachi no Umi by Sammy",
+        "video": "https://naedist.animemusicquiz.com/eod31f.webm",
+        "mp3": "https://naedist.animemusicquiz.com/j0ckw9.mp3"
+    },
+    {
+        "id": 51,
+        "anime": "Digimon Adventure: Bokura no War Game - Ending 1",
+        "name": "Sakuhin No.2 'Haru' I Chouchou ~Bokura no War Game!~ by AiM",
+        "video": "https://naedist.animemusicquiz.com/h6vkjz.webm",
+        "mp3": "https://naedist.animemusicquiz.com/5nup0q.mp3"
+    },
+    {
+        "id": 52,
+        "anime": "Digimon Adventure 02: Digimon Hurricane Jouriku - Chouzetsu Shinka!! Ougon no Digimental - Ending 1",
+        "name": "Stand By Me ~Hito Natsu no Bouken~ by AiM",
+        "video": "https://naedist.animemusicquiz.com/03e9xm.webm",
+        "mp3": "https://naedist.animemusicquiz.com/nxeo3m.mp3"
+    },
+    {
+        "id": 53,
+        "anime": "Digimon Adventure 02: Digimon Hurricane Jouriku - Chouzetsu Shinka!! Ougon no Digimental - Insert Song",
+        "name": "FOREVER FRIENDS by Keiko Hashizume",
+        "video": "https://naedist.animemusicquiz.com/y5dcx2.webm",
+        "mp3": "https://naedist.animemusicquiz.com/f1omce.mp3"
+    },
+    {
+        "id": 54,
+        "anime": "Digimon Tamers: Bousou Digimon Tokkyuu - Ending 1",
+        "name": "Yuuhi no Yakusoku by AiM",
+        "video": "https://naedist.animemusicquiz.com/dy5370.webm",
+        "mp3": "https://naedist.animemusicquiz.com/nzwg7b.mp3"
+    },
+    {
+        "id": 55,
+        "anime": "Digimon Tamers: Bousou Digimon Tokkyuu - Insert Song",
+        "name": "Yuuhi no Yakusoku by Fumiko Orikasa",
+        "video": "https://naedist.animemusicquiz.com/lb6ab4.webm",
+        "mp3": "https://naedist.animemusicquiz.com/irld6k.mp3"
+    },
+    {
+        "id": 56,
+        "anime": "Digimon Savers - Opening 1",
+        "name": "Gouing! Going! My Soul!! by Dynamite SHU",
+        "video": "https://naedist.animemusicquiz.com/htw1e4.webm",
+        "mp3": "https://naedist.animemusicquiz.com/eqabhz.mp3"
+    },
+    {
+        "id": 57,
+        "anime": "Digimon Savers - Opening 2",
+        "name": "Hirari by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/2ey9f7.webm",
+        "mp3": "https://naedist.animemusicquiz.com/gvjmlh.mp3"
+    },
+    {
+        "id": 58,
+        "anime": "Digimon Savers - Ending 1",
+        "name": "One Star by Yosuke Ito",
+        "video": "https://naedist.animemusicquiz.com/8hjrfd.webm",
+        "mp3": "https://naedist.animemusicquiz.com/frrwd3.mp3"
+    },
+    {
+        "id": 59,
+        "anime": "Digimon Savers - Ending 2",
+        "name": "Ryuusei by MiyuMiyu",
+        "video": "https://naedist.animemusicquiz.com/fvh8dw.webm",
+        "mp3": "https://naedist.animemusicquiz.com/ekyxt0.mp3"
+    },
+    {
+        "id": 60,
+        "anime": "Digimon Savers - Insert Song",
+        "name": "Believer by Ikuo",
+        "video": "https://naedist.animemusicquiz.com/8k0ywd.webm",
+        "mp3": "https://naedist.animemusicquiz.com/ct5lj9.mp3"
+    },
+    {
+        "id": 61,
+        "anime": "Digimon Xros Wars - Opening 1",
+        "name": "Never Give Up! by Sonar Pocket",
+        "video": "https://naedist.animemusicquiz.com/f7b3dy.webm",
+        "mp3": "https://naedist.animemusicquiz.com/vm35ac.mp3"
+    },
+    {
+        "id": 62,
+        "anime": "Digimon Xros Wars - Opening 2",
+        "name": "New World by twill",
+        "video": "https://naedist.animemusicquiz.com/t26ur6.webm",
+        "mp3": "https://naedist.animemusicquiz.com/x4x6ut.mp3"
+    },
+    {
+        "id": 63,
+        "anime": "Digimon Xros Wars - Insert Song",
+        "name": "BLAZING BLUE FLARE by Hideaki Takatori",
+        "video": "https://naedist.animemusicquiz.com/inysr6.webm",
+        "mp3": "https://naedist.animemusicquiz.com/eqnvfc.mp3"
+    },
+    {
+        "id": 64,
+        "anime": "Digimon Xros Wars - Insert Song",
+        "name": "Evolution & DigiXros ver. KIRIHA by Takayoshi Tanimoto",
+        "video": "https://naedist.animemusicquiz.com/zhtfwi.webm",
+        "mp3": "https://naedist.animemusicquiz.com/f079a1.mp3"
+    },
+    {
+        "id": 65,
+        "anime": "Digimon Xros Wars - Insert Song",
+        "name": "Evolution & DigiXros ver. TAIKI by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/weknpe.webm",
+        "mp3": "https://naedist.animemusicquiz.com/pumn44.mp3"
+    },
+    {
+        "id": 66,
+        "anime": "Digimon Xros Wars - Insert Song",
+        "name": "Sora Mau Yuusha! X5 by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/42092r.webm",
+        "mp3": "https://naedist.animemusicquiz.com/bv4r0b.mp3"
+    },
+    {
+        "id": 67,
+        "anime": "Digimon Xros Wars - Insert Song",
+        "name": "WE ARE Xros Heart! by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/a4z2fh.webm",
+        "mp3": "https://naedist.animemusicquiz.com/jp0fj0.mp3"
+    },
+    {
+        "id": 68,
+        "anime": "Digimon Xros Wars - Insert Song",
+        "name": "WE ARE Xros Heart! Ver.X7 by Kouji Wada & Takayoshi Tanimoto & Ayumi Miyazaki",
+        "video": "https://naedist.animemusicquiz.com/czhgnf.webm",
+        "mp3": "https://naedist.animemusicquiz.com/81k0pd.mp3"
+    },
+    {
+        "id": 69,
+        "anime": "Digimon Xros Wars - Insert Song",
+        "name": "X4B THE GUARDIAN by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/78t6rg.webm",
+        "mp3": "https://naedist.animemusicquiz.com/x7j38a.mp3"
+    },
+    {
+        "id": 70,
+        "anime": "Digimon Xros Wars - Insert Song",
+        "name": "Evolution & DigiXros ver.TAIKI by Kouji Wada & Takayoshi Tanimoto",
+        "video": "https://naedist.animemusicquiz.com/45pfzw.webm",
+        "mp3": "https://naedist.animemusicquiz.com/uy0adk.mp3"
+    },
+    {
+        "id": 71,
+        "anime": "Digimon Xros Wars - Insert Song",
+        "name": "DARK KNIGHT~Fujimi no Ouja~ by Takayoshi Tanimoto",
+        "video": "https://naedist.animemusicquiz.com/gcfghg.webm",
+        "mp3": "https://naedist.animemusicquiz.com/w5n29e.mp3"
+    },
+    {
+        "id": 72,
+        "anime": "Digimon Xros Wars: Toki o Kakeru Shounen Hunter-tachi - Opening 1",
+        "name": "STAND UP by twill",
+        "video": "https://naedist.animemusicquiz.com/8twmew.webm",
+        "mp3": "https://naedist.animemusicquiz.com/mw8uhk.mp3"
+    },
+    {
+        "id": 73,
+        "anime": "Digimon Xros Wars: Toki o Kakeru Shounen Hunter-tachi - Insert Song",
+        "name": "Tagiru Chikara! by Psychic Lover",
+        "video": "https://naedist.animemusicquiz.com/b7yket.webm",
+        "mp3": "https://naedist.animemusicquiz.com/c7mkdj.mp3"
+    },
+    {
+        "id": 74,
+        "anime": "Digimon Xros Wars: Toki o Kakeru Shounen Hunter-tachi - Insert Song",
+        "name": "Legend Xros Wars by YOFFY & Takafumi Iwasaki",
+        "video": "https://naedist.animemusicquiz.com/vemtnx.webm",
+        "mp3": "https://naedist.animemusicquiz.com/6v04dm.mp3"
+    },
+    {
+        "id": 75,
+        "anime": "Digimon Xros Wars: Toki o Kakeru Shounen Hunter-tachi - Insert Song",
+        "name": "Shining Dreamers by Takafumi Iwasaki",
+        "video": "https://naedist.animemusicquiz.com/u6r2g8.webm",
+        "mp3": "https://naedist.animemusicquiz.com/8ssa2v.mp3"
+    },
+    {
+        "id": 76,
+        "anime": "Digimon Adventure tri. Saikai - Opening 1",
+        "name": "Butter-Fly~tri.Version~ by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/554n8i.webm",
+        "mp3": "https://naedist.animemusicquiz.com/v1s7qc.mp3"
+    },
+    {
+        "id": 77,
+        "anime": "Digimon Adventure tri. Saikai - Ending 1",
+        "name": "I wish~tri.Version~ by AiM",
+        "video": "https://naedist.animemusicquiz.com/9amjpe.webm",
+        "mp3": "https://naedist.animemusicquiz.com/7qdeyq.mp3"
+    },
+    {
+        "id": 78,
+        "anime": "Digimon Adventure tri. Saikai - Insert Song",
+        "name": "brave heart~tri.Version~ by Ayumi Miyazaki",
+        "video": "https://naedist.animemusicquiz.com/uh3ley.webm",
+        "mp3": "https://naedist.animemusicquiz.com/ibnyue.mp3"
+    },
+    {
+        "id": 79,
+        "anime": "Digimon Adventure tri. Ketsui - Ending 1",
+        "name": "Seven~tri.Version~ by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/1mhxly.webm",
+        "mp3": "https://naedist.animemusicquiz.com/xxd3yx.mp3"
+    },
+    {
+        "id": 80,
+        "anime": "Digimon Adventure tri. Kokuhaku - Ending 1",
+        "name": "Boku ni Totte by KNIFE OF DAY",
+        "video": "https://naedist.animemusicquiz.com/0wjboo.webm",
+        "mp3": "https://naedist.animemusicquiz.com/5ga5nd.mp3"
+    },
+    {
+        "id": 81,
+        "anime": "Digimon Universe: Appli Monsters - Opening 1",
+        "name": "DiVE!! by Amatsuki",
+        "video": "https://naedist.animemusicquiz.com/va9hxt.webm",
+        "mp3": "https://naedist.animemusicquiz.com/8p40ey.mp3"
+    },
+    {
+        "id": 82,
+        "anime": "Digimon Universe: Appli Monsters - Opening 2",
+        "name": "Gatchen! by SymaG",
+        "video": "https://naedist.animemusicquiz.com/0yvy8y.webm",
+        "mp3": "https://naedist.animemusicquiz.com/cpxnss.mp3"
+    },
+    {
+        "id": 83,
+        "anime": "Digimon Universe: Appli Monsters - Ending 1",
+        "name": "Aoi Honoo Syndrome by Riho Iida",
+        "video": "https://naedist.animemusicquiz.com/c0xgbd.webm",
+        "mp3": "https://naedist.animemusicquiz.com/g5b2k9.mp3"
+    },
+    {
+        "id": 84,
+        "anime": "Digimon Universe: Appli Monsters - Ending 2",
+        "name": "Ai by Ami Wajima",
+        "video": "https://naedist.animemusicquiz.com/m5lovd.webm",
+        "mp3": "https://naedist.animemusicquiz.com/zfx35c.mp3"
+    },
+    {
+        "id": 85,
+        "anime": "Digimon Universe: Appli Monsters - Ending 3",
+        "name": "Little P by Ange☆Reve",
+        "video": "https://naedist.animemusicquiz.com/9483lo.webm",
+        "mp3": "https://naedist.animemusicquiz.com/i3zsie.mp3"
+    },
+    {
+        "id": 86,
+        "anime": "Digimon Universe: Appli Monsters - Ending 4",
+        "name": "Perfect World by Traffic Light.",
+        "video": "https://naedist.animemusicquiz.com/xkvb4a.webm",
+        "mp3": "https://naedist.animemusicquiz.com/l5z0bl.mp3"
+    },
+    {
+        "id": 87,
+        "anime": "Digimon Universe: Appli Monsters - Insert Song",
+        "name": "Yubikiri Egao de Dokkan Punch☆ by Umeka Shouji",
+        "video": "https://naedist.animemusicquiz.com/br3qjn.webm",
+        "mp3": "https://naedist.animemusicquiz.com/u9x1hl.mp3"
+    },
+    {
+        "id": 88,
+        "anime": "Digimon Universe: Appli Monsters - Insert Song",
+        "name": "BE MY LIGHT by SymaG",
+        "video": "https://naedist.animemusicquiz.com/cgk27s.webm",
+        "mp3": "https://naedist.animemusicquiz.com/7oivne.mp3"
+    },
+    {
+        "id": 89,
+        "anime": "Digimon Universe: Appli Monsters - Insert Song",
+        "name": "Hallelujah by Yumi Uchiyama & Kokoro Kikuchi",
+        "video": "https://naedist.animemusicquiz.com/31lilz.webm",
+        "mp3": "https://naedist.animemusicquiz.com/5jkqoh.mp3"
+    },
+    {
+        "id": 90,
+        "anime": "Digimon Adventure tri. Soushitsu - Ending 1",
+        "name": "keep on~tri.Version~ by AiM",
+        "video": "https://naedist.animemusicquiz.com/ia1u6k.webm",
+        "mp3": "https://naedist.animemusicquiz.com/1042tx.mp3"
+    },
+    {
+        "id": 91,
+        "anime": "Digimon Adventure tri. Kyousei - Ending 1",
+        "name": "Aikotoba by Ayumi Miyazaki & AiM",
+        "video": "https://naedist.animemusicquiz.com/f4zymx.webm",
+        "mp3": "https://naedist.animemusicquiz.com/b0kohk.mp3"
+    },
+    {
+        "id": 92,
+        "anime": "Digimon Adventure tri. Bokura no Mirai - Ending 1",
+        "name": "Butter-Fly~tri.Version~ by Erabareshi Kodomo-tachi, Digimon Shinkas, Ayumi Miyazaki, AiM with Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/zu01e3.webm",
+        "mp3": "https://naedist.animemusicquiz.com/f19lzv.mp3"
+    },
+    {
+        "id": 93,
+        "anime": "Digimon Adventure: Last Evolution Kizuna - Ending 1",
+        "name": "Hanarete Itemo by AiM",
+        "video": "https://naedist.animemusicquiz.com/rkly2i.webm",
+        "mp3": "https://naedist.animemusicquiz.com/isji57.mp3"
+    },
+    {
+        "id": 94,
+        "anime": "Digimon Adventure: Last Evolution Kizuna - Insert Song",
+        "name": "Sono Saki e by Ayumi Miyazaki",
+        "video": "https://naedist.animemusicquiz.com/wzxo4c.webm",
+        "mp3": "https://naedist.animemusicquiz.com/7ss38n.mp3"
+    },
+    {
+        "id": 95,
+        "anime": "Digimon Adventure: Last Evolution Kizuna - Insert Song",
+        "name": "brave heart~LAST EVOLUTION Version~ by Ayumi Miyazaki",
+        "video": "https://naedist.animemusicquiz.com/ypqefa.webm",
+        "mp3": "https://naedist.animemusicquiz.com/6ck5ew.mp3"
+    },
+    {
+        "id": 96,
+        "anime": "Digimon Adventure: - Opening 1",
+        "name": "Mikakunin Hikousen by Takayoshi Tanimoto",
+        "video": "https://naedist.animemusicquiz.com/zpazb6.webm",
+        "mp3": "https://naedist.animemusicquiz.com/bcgpu9.mp3"
+    },
+    {
+        "id": 97,
+        "anime": "Digimon Adventure: - Ending 1",
+        "name": "Kuyashi-sa wa Tane by Chiai Fujikawa",
+        "video": "https://naedist.animemusicquiz.com/odf07q.webm",
+        "mp3": "https://naedist.animemusicquiz.com/p3167r.mp3"
+    },
+    {
+        "id": 98,
+        "anime": "Digimon Adventure: - Ending 2",
+        "name": "Q? by Reol",
+        "video": "https://naedist.animemusicquiz.com/i9rtyb.webm",
+        "mp3": "https://naedist.animemusicquiz.com/nolgtw.mp3"
+    },
+    {
+        "id": 99,
+        "anime": "Digimon Adventure: - Ending 3",
+        "name": "Mind game by Maica_n",
+        "video": "https://naedist.animemusicquiz.com/j3gg9o.webm",
+        "mp3": "https://naedist.animemusicquiz.com/b0rv1b.mp3"
+    },
+    {
+        "id": 100,
+        "anime": "Digimon Adventure: - Ending 4",
+        "name": "Overseas Highway by Wolpis Carter",
+        "video": "https://naedist.animemusicquiz.com/h08gww.webm",
+        "mp3": "https://naedist.animemusicquiz.com/v9q0xn.mp3"
+    },
+    {
+        "id": 101,
+        "anime": "Digimon Adventure: - Ending 5",
+        "name": "Dreamers by ATEEZ",
+        "video": "https://naedist.animemusicquiz.com/l654ua.webm",
+        "mp3": "https://naedist.animemusicquiz.com/3wdclu.mp3"
+    },
+    {
+        "id": 102,
+        "anime": "Digimon Adventure: - Insert Song",
+        "name": "Be The Winners by Takayoshi Tanimoto",
+        "video": "https://naedist.animemusicquiz.com/kx2zn0.webm",
+        "mp3": "https://naedist.animemusicquiz.com/lzu41w.mp3"
+    },
+    {
+        "id": 103,
+        "anime": "Digimon Adventure: - Insert Song",
+        "name": "X-treme Fight by Takayoshi Tanimoto",
+        "video": "https://naedist.animemusicquiz.com/zp8cyf.webm",
+        "mp3": "https://naedist.animemusicquiz.com/j7s46p.mp3"
+    },
+    {
+        "id": 104,
+        "anime": "Digimon Adventure: - Insert Song",
+        "name": "Break the chain by Takayoshi Tanimoto",
+        "video": "https://naedist.animemusicquiz.com/r46tvn.webm",
+        "mp3": "https://naedist.animemusicquiz.com/gs343c.mp3"
+    },
+    {
+        "id": 105,
+        "anime": "Digimon Ghost Game - Opening 1",
+        "name": "FACTION by Wienners",
+        "video": "https://naedist.animemusicquiz.com/m5d4ku.webm",
+        "mp3": "https://naedist.animemusicquiz.com/n4y1k5.mp3"
+    },
+    {
+        "id": 106,
+        "anime": "Digimon Ghost Game - Ending 1",
+        "name": "Pedal by Aiiro Apollo",
+        "video": "https://naedist.animemusicquiz.com/g1xgyb.webm",
+        "mp3": "https://naedist.animemusicquiz.com/6a8go3.mp3"
+    },
+    {
+        "id": 107,
+        "anime": "Digimon Ghost Game - Ending 2",
+        "name": "Datte Kyou made Koiwazurai by BMK",
+        "video": "https://naedist.animemusicquiz.com/szu72c.webm",
+        "mp3": "https://naedist.animemusicquiz.com/4k7qvn.mp3"
+    },
+    {
+        "id": 108,
+        "anime": "Digimon Ghost Game - Ending 3",
+        "name": "Hikari Au Mono-tachi by Bye-Bye-Hand no Houteishiki",
+        "video": "https://naedist.animemusicquiz.com/t2g2de.webm",
+        "mp3": "https://naedist.animemusicquiz.com/62vh6y.mp3"
+    },
+    {
+        "id": 109,
+        "anime": "Digimon Ghost Game - Ending 4",
+        "name": "Monster Disco by Shikao Suga × Hyadain",
+        "video": "https://naedist.animemusicquiz.com/d7bpcy.webm",
+        "mp3": "https://naedist.animemusicquiz.com/kce0f2.mp3"
+    },
+    {
+        "id": 110,
+        "anime": "Digimon Ghost Game - Ending 5",
+        "name": "STRAWBERRY by kobore",
+        "video": "https://naedist.animemusicquiz.com/t33if1.webm",
+        "mp3": "https://naedist.animemusicquiz.com/qex0vb.mp3"
+    },
+    {
+        "id": 111,
+        "anime": "Digimon Ghost Game - Ending 6",
+        "name": "Take Me Maybe by Penthouse",
+        "video": "https://naedist.animemusicquiz.com/c6wsf9.webm",
+        "mp3": "https://naedist.animemusicquiz.com/xx65a2.mp3"
+    },
+    {
+        "id": 112,
+        "anime": "Digimon Ghost Game - Insert Song",
+        "name": "First Riders by Masukura Yoshimasa",
+        "video": "https://naedist.animemusicquiz.com/vats4i.webm",
+        "mp3": "https://naedist.animemusicquiz.com/fnj867.mp3"
+    },
+    {
+        "id": 113,
+        "anime": "Digimon Ghost Game - Insert Song",
+        "name": "MAKUAKE by Masukura Yoshimasa",
+        "video": "https://naedist.animemusicquiz.com/him4lv.webm",
+        "mp3": "https://naedist.animemusicquiz.com/0q1f9p.mp3"
+    },
+    {
+        "id": 114,
+        "anime": "Digimon Adventure 02: The Beginning - Ending 1",
+        "name": "Various Colors by AiM",
+        "video": "https://naedist.animemusicquiz.com/65cf76.webm",
+        "mp3": "https://naedist.animemusicquiz.com/9ivmv8.mp3"
+    },
+    {
+        "id": 115,
+        "anime": "Digimon Adventure 02: The Beginning - Insert Song",
+        "name": "Target ~Akai Shougeki~ -THE BEGINNING Ver.- by Kouji Wada",
+        "video": "https://naedist.animemusicquiz.com/9g7u67.webm",
+        "mp3": "https://naedist.animemusicquiz.com/7ffi2j.mp3"
+    },
+    {
+        "id": 116,
+        "anime": "Digimon Adventure 02: The Beginning - Insert Song",
+        "name": "Beat Hit! -THE BEGINNING New Vocal Arrange Ver.- by Ayumi Miyazaki",
+        "video": "https://naedist.animemusicquiz.com/unhpnr.webm",
+        "mp3": "https://naedist.animemusicquiz.com/xfz6nz.mp3"
+    },
+    {
+        "id": 117,
+        "anime": "Digimon Beatbreak - Opening 1",
+        "name": "Mad Pulse by MADKID",
+        "video": "https://naedist.animemusicquiz.com/x4ajmkgtpwrmvokq.webm",
+        "mp3": null
+    },
+    {
+        "id": 118,
+        "anime": "Digimon Beatbreak - Ending 1",
+        "name": "beat up by Ai Tomioka",
+        "video": "https://naedist.animemusicquiz.com/3jtt2s0q2z97jm8w.webm",
+        "mp3": null
+    },
+    {
+        "id": 119,
+        "anime": "Digimon Beatbreak - Ending 2",
+        "name": "BRAVE GROOVE by iLiFE!",
+        "video": "https://naedist.animemusicquiz.com/b5d2tpulbi9wmt3t.webm",
+        "mp3": "https://naedist.animemusicquiz.com/e0u6yd.mp3"
+    },
+    {
+        "id": 120,
+        "anime": "Digimon Beatbreak - Insert Song",
+        "name": "Edge of Limit by Yagitaro.",
+        "video": "https://naedist.animemusicquiz.com/chjo4h.webm",
+        "mp3": "https://naedist.animemusicquiz.com/cysfje.mp3"
+    }
+]
